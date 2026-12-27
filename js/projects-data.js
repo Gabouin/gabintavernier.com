@@ -29,11 +29,11 @@ const projects = [
     hackatime: null,
   },
   {
-    title: "Gabin.gay",
+    title: "Gabintavernier.com",
     description: "The personal page you are currently on! Made in html, css and js. Lowk cute and it's not ai slop bang bang! Fun fact, the font is custom made by me.",
     image: "../images/projects/gabin-gay.webp",
-    demo: "https://gabin.gay",
-    repo: "https://github.com/gabouin/gabin.gay",
+    demo: "https://gabintavernier.com",
+    repo: "https://github.com/gabouin/gabintavernier.com",
     hackatime: ["gabintavernier.com-v2", "website"],
   }
 ];
