@@ -3,7 +3,7 @@
   <img width="275" height="142" alt="image" src="images/readme/gaybin.png.gif" />
 
   <br>
-  <a href="https://gabin.gay">gabin.gay</a>
+  <a href="https://gabintavernier.com">gabintavernier.com</a>
   <br>
 </h1>
 
@@ -38,13 +38,12 @@ A cute space for me to showcase my projects, my photos, what i do in my life. Yo
 
 ## About the Project
 
-**[Gabin.gay](https://gabin.gay)** is my personal website, where I share my hardware projects, my analog photography and (soon) my digital photography as well as my experience/past roles in Hack Club and an article page.
+**[gabintavernier.com](https://gabintavernier.com)** is my personal website, where I share my hardware projects, my analog photography and (soon) my digital photography as well as my experience/past roles in Hack Club and an article page.
 
 ### Features
 
 - **Animated boxes** on the home page that reveal my pictures and projects on hover
 - **Photography gallery** sorted in folders, with picture details on hover and a big view you can swipe
-- **Hand-drawn** cute flowers all over the website, you ca drag and throw them, they'll bounce everywhere!
 -**Hand-drawn** custom font, visible all over the website.
 - **Markdown-rendered article page** thanks to a js script that transform the md written article in html
 - **Commit fetch** in the footer to know the latest update!
@@ -57,8 +56,8 @@ To run the site locally you only need [Node.js](https://nodejs.org) (for the blo
 
 ```sh
 # 1. clone the repo
-git clone https://github.com/Gabouin/gabin.gay.git
-cd gabin.gay
+git clone https://github.com/Gabouin/gabintavernier.com.git
+cd gabintavernier.com
 
 # 2. install the dependencies (only needed for the blog build and the photo admin)
 npm install
@@ -117,7 +116,7 @@ This opens a small local admin to add, sort and publish photos. The full guide i
 ## Repository Structure
 
 - `index.html` the home page (kept at the root so GitHub Pages serves it)
-- `projects/`, `photos/`, `role/`, `blog/`, `contact/` the other pages, one folder with an `index.html` each, so the address is `gabin.gay/role`
+- `projects/`, `photos/`, `role/`, `blog/`, `contact/` the other pages, one folder with an `index.html` each, so the address is `gabintavernier.com/role`
 - `blog/<name>/` one folder per article: the Markdown source (`article.md`) and the HTML generated from it
 - `projects/<name>/` one detail page per project
 - `pages/` only redirects, so the old addresses still work
@@ -126,7 +125,7 @@ This opens a small local admin to add, sort and publish photos. The full guide i
 - `tools/photos/` the local photo admin, the site itself never uses it
 - `docs/` guides
 - `fonts/` custom font
-- `images/` site assets (`photos/` light versions of the gallery photos, `analog/` home page photos, `illustrations/` flowers and badges, `projects/` project images, `readme/` screenshots used in this README)
+- `images/` site assets (`photos/` light versions of the gallery photos, `analog/` home page photos, `illustrations/` boxes and badges, `projects/` project images, `readme/` screenshots used in this README)
 - `package.json` npm dependencies and the `build` and `photos` scripts
 - `CNAME` custom domain for GitHub Pages
 

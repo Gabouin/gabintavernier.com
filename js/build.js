@@ -246,7 +246,7 @@ function renderPostPage(title, html) {
       }
 
       .article-shell hr::after {
-        content: "✿  ✿  ✿";
+        content: "•  •  •";
         color: #FFF4FD;
         letter-spacing: 0.4em;
         font-size: 1.2rem;
@@ -277,11 +277,6 @@ function renderPostPage(title, html) {
           <li><a href="../../role/">Experience</a></li>
           <li><a href="../../blog/" class="active">Blog</a></li>
         </ul>
-      </nav>
-      <nav class="toggle-no-flower">
-        <button id="ImgToggle" class="toggle-flower">
-          <img src="../../images/illustrations/no-flower.png" alt="no flower btn" />
-        </button>
       </nav>
       <div class="btns">
         <a href="https://github.com/gabouin" class="github-link" target="_blank" rel="noopener noreferrer">Github</a>

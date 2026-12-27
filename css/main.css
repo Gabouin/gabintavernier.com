@@ -2175,3 +2175,7 @@ body.blog-page {
   .project-pair { gap: 8px; }
   .project-text pre { font-size: 0.68em; }
 }
+
+/* no flowers on this version of the site, even on a page that comes from gabin.gay */
+.flower,
+.toggle-no-flower { display: none; }
