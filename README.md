@@ -33,7 +33,7 @@ A cute space for me to showcase my projects, my photos, what i do in my life. Yo
 
 <br>
 <p align="center">
-  <img width=80% alt="home page of gabin.gay" src="images/readme/home.png" />
+  <img width=80% alt="home page of gabintavernier.com" src="images/readme/home.png" />
 </p>
 
 ## About the Project
