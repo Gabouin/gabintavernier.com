@@ -171,13 +171,19 @@ body {
   background: rgb(240, 240, 240);
 }
 
-p.about {
+.about {
   color: rgb(95, 95, 95);
   font-size: clamp(1.25rem, 2.2vw, 2rem);
   line-height: 1.6;
   margin: 0.8em 0 0 3em;
   padding-right: 1.5em;
   margin-left: var(--page-gutter);
+}
+/* my name is the title of the page, but it stays in the middle of the sentence */
+.about h1 {
+  display: inline;
+  margin: 0;
+  font: inherit;
 }
 
 .wip {
@@ -492,7 +498,7 @@ a.box:active {
 @media screen and (min-width: 1440px) {
   :root { --text-col: 50%; }
 
-  p.about {
+  .about {
     font-size: clamp(2rem, 2.2vw, 2.5rem);
     
   }
@@ -505,7 +511,7 @@ a.box:active {
 @media screen and (min-width: 1800px) {
   :root { --text-col: 48%; }
 
-  p.about {
+  .about {
     font-size: clamp(2.2rem, 2.2vw, 2.8rem);
   }
 
@@ -1700,7 +1706,7 @@ body.blog-page {
 
   .navbar a { padding: 5px 14px; }
 
-  p.about {
+  .about {
     max-width: 640px;
     margin: 0.8em auto 0;
     padding: 0 20px;
@@ -1902,7 +1908,7 @@ body.blog-page {
   .photo-page:not(.gallery-page) .yellow-flower,
   .photo-page:not(.gallery-page) .blue-flower { top: 47%; }
 
-  p.about {
+  .about {
     font-size: 1.15rem;
     line-height: 1.55;
     padding: 0 16px;
@@ -2176,7 +2182,7 @@ body.blog-page {
   .project-text pre { font-size: 0.68em; }
 }
 
-/* no flowers on this version of the site, even on a page that comes from gabin.gay */
+/* no flowers on this version of the site */
 .flower,
 .toggle-no-flower { display: none; }
 

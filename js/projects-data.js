@@ -31,7 +31,7 @@ const projects = [
   {
     title: "Gabintavernier.com",
     description: "The personal page you are currently on! Made in html, css and js. Lowk cute and it's not ai slop bang bang! Fun fact, the font is custom made by me.",
-    image: "../images/projects/gabin-gay.webp",
+    image: "../images/projects/gabintavernier.webp",
     demo: "https://gabintavernier.com",
     repo: "https://github.com/gabouin/gabintavernier.com",
     hackatime: ["gabintavernier.com-v2", "website"],

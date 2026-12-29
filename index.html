@@ -3,7 +3,7 @@
   <head>
     <link rel="icon" href="favicon.ico" sizes="any" />
     <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-    <link rel="stylesheet" href="css/main.css?v=14" />
+    <link rel="stylesheet" href="css/main.css?v=15" />
     <script src="js/script.js?v=3" defer></script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -13,9 +13,39 @@
     />
     <meta
       name="description"
-      content="Hi! Click here, it's my website!! It's just chill and cool."
+      content="The personal website of Gabin Tavernier: hardware projects, analog and digital photography, articles and what I do in Hack Club, from Reunion Island."
     />
-    <title>Gabin - Home</title>
+    <title>Gabin Tavernier</title>
+    <link rel="canonical" href="https://gabintavernier.com/" />
+    <!-- Who the site is about, for the search engines -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://gabintavernier.com/#website",
+            "url": "https://gabintavernier.com/",
+            "name": "Gabin Tavernier",
+            "inLanguage": "en",
+            "about": {
+              "@id": "https://gabintavernier.com/#me"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://gabintavernier.com/#me",
+            "name": "Gabin Tavernier",
+            "givenName": "Gabin",
+            "familyName": "Tavernier",
+            "url": "https://gabintavernier.com/",
+            "sameAs": [
+              "https://instagram.com/gabin.tvr_"
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body class="home-page">
     <div id="header">
@@ -35,11 +65,11 @@
     </div>
 
 
-    <p class="about">
-      Hey there, I'm <span class="text-neutral-900">Gabin</span>! Welcome
+    <div class="about">
+      Hey there, I'm <h1>Gabin Tavernier</h1>! Welcome
       in this <i>small, original, yet polyvalent personnal website</i>&nbsp;! I&nbsp;design
       <a href="projects/" class="projects-link">hardware&nbsp;projects</a> and learn my way through software!
-    </p>
+    </div>
     <p class="about">
       I&nbsp;am <a href="role/" class="hc-link">active in Hack Club</a> (JOIN!!!) and work to become a HC gappie next year.
     </p>

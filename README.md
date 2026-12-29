@@ -121,7 +121,7 @@ This opens a small local admin to add, sort and publish photos. The full guide i
 - `projects/<name>/` one detail page per project
 - `pages/` only redirects, so the old addresses still work
 - `css/main.css` the single stylesheet for the whole site
-- `js/` scripts: `script.js` (shared behaviour), `projects.js` and `projects-data.js` (projects page), `photos.js` and `photos-data.js` (photos page), `build.js` (Markdown to HTML for the blog)
+- `js/` scripts: `script.js` (shared behaviour), `projects.js` and `projects-data.js` (projects page), `photos.js` and `photos-data.js` (photos page), `build.js` (Markdown to HTML for the blog, and `sitemap.xml`: run it after adding a page)
 - `tools/photos/` the local photo admin, the site itself never uses it
 - `docs/` guides
 - `fonts/` custom font

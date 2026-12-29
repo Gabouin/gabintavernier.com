@@ -4,6 +4,7 @@ const { marked } = require('marked');
 
 const rootDir = path.resolve(__dirname, '..');
 const blogDir = path.join(rootDir, 'blog');
+const siteUrl = 'https://gabintavernier.com/';
 
 function getTitle(markdown, fallback) {
   const match = markdown.match(/^#\s+(.+)$/m);
@@ -22,7 +23,15 @@ function escapeHtml(s) {
     .replace(/"/g, '&quot;');
 }
 
-function renderPostPage(title, html) {
+// The grey text under the title in Google: the start of the article
+function getDescription(html) {
+  const first = html.match(/<p>([\s\S]*?)<\/p>/);
+  const text = first ? first[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : '';
+  if (text.length <= 155) return text;
+  return `${text.slice(0, 155).replace(/\s+\S*$/, '')}...`;
+}
+
+function renderPostPage(title, html, name) {
   return `<!doctype html>
 <html lang="en">
   <head>
@@ -30,7 +39,9 @@ function renderPostPage(title, html) {
     <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>${title}</title>
+    <meta name="description" content="${getDescription(html)}" />
+    <title>${escapeHtml(title)} - Gabin Tavernier</title>
+    <link rel="canonical" href="${siteUrl}blog/${name}/" />
     <link rel="stylesheet" href="../../css/main.css?v=13" />
     <script src="../../js/script.js?v=3" defer></script>
     <style>
@@ -307,8 +318,29 @@ for (const name of names) {
     gfm: true,
   });
   const outputPath = path.join(blogDir, name, 'index.html');
-  fs.writeFileSync(outputPath, renderPostPage(title, html), 'utf8');
+  fs.writeFileSync(outputPath, renderPostPage(title, html, name), 'utf8');
   console.log(`Generated ${path.relative(rootDir, outputPath)}`);
 }
+
+// sitemap.xml: the list of the pages, for the search engines
+const projectsDir = path.join(rootDir, 'projects');
+const projects = fs.readdirSync(projectsDir)
+  .filter((name) => fs.existsSync(path.join(projectsDir, name, 'index.html')))
+  .sort();
+const pages = [
+  '',
+  'projects/',
+  ...projects.map((name) => `projects/${name}/`),
+  'photos/',
+  'role/',
+  'blog/',
+  ...names.map((name) => `blog/${name}/`),
+];
+fs.writeFileSync(path.join(rootDir, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${pages.map((page) => `  <url><loc>${siteUrl}${page}</loc></url>`).join('\n')}
+</urlset>
+`, 'utf8');
+console.log('Generated sitemap.xml');
 
 console.log(`Done. Generated ${names.length} article(s).`);
