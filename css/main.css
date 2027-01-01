@@ -365,15 +365,12 @@ body {
   line-height: 1.15;
 }
 .paper-small {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  padding-top: 1.2cqw;
+  display: block;
+  padding-top: 1.4cqw;
   border-top: 1px solid rgb(95, 95, 95);
-  font-size: 2.55cqw;
+  font-size: 3.3cqw;
   line-height: 1.2;
 }
-.paper-small span:first-child { padding-right: 1.2cqw; border-right: 1px solid rgb(95, 95, 95); }
-.paper-small span:last-child { padding-left: 1.2cqw; }
 
 @media screen and (min-width: 1025px) {
   .home-page .btns { position: relative; z-index: 1; } /* the flag comes close to it */
@@ -413,7 +410,7 @@ body {
   .home-paper { inset: 0; }
   .paper-name { font-size: 8cqw; }
   .paper-big { font-size: 5.6cqw; }
-  .paper-small { font-size: 3.6cqw; }
+  .paper-small { font-size: 4.9cqw; }
   .home-blog .home-label { right: -33cqw; top: 22cqw; }
 }
 @media (prefers-reduced-motion: reduce) {
